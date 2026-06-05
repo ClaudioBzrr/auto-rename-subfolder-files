@@ -1,6 +1,9 @@
 import z from 'zod'
+import dotenv from 'dotenv'
 
-const  envSchema =  z.object({
+dotenv.config()
+
+const envSchema = z.object({
     INPUT_PATH: z.string(),
     IGNORE_FOLDERS: z.string().transform(value => value.split(",")),
     PREFIX: z.string(),

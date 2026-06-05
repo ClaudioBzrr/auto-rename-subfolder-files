@@ -5,9 +5,10 @@
   "description": "",
   "main": "src/app.ts",
   "scripts": {
-    "dev":"node --env-file .env --watch src/app.ts",
-    "setup":"node --env-file .env src/setup.ts",
-    "start":"node --env-file .env src/app.ts",
+    "dev": "node --env-file .env --watch src/app.ts",
+    "setup": "node --env-file .env src/setup.ts",
+    "start": "node --env-file .env src/app.ts",
+    "build": "node build.js",
     "postinstall": "npm run setup"
   },
   "keywords": [],
@@ -15,6 +16,8 @@
   "license": "ISC",
   "dependencies": {
     "@types/node": "^24.7.0",
+    "dotenv": "^16.4.7",
+    "postject": "^1.0.0-alpha.6",
     "typescript": "^5.9.3",
     "zod": "^4.1.12"
   }
